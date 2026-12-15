@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react/issue-tracker/static/css/main.2c09bbc0.css",
+    "main.js": "/react/issue-tracker/static/js/main.200f6848.js",
+    "static/js/453.5ecdc30c.chunk.js": "/react/issue-tracker/static/js/453.5ecdc30c.chunk.js",
+    "index.html": "/react/issue-tracker/index.html",
+    "main.2c09bbc0.css.map": "/react/issue-tracker/static/css/main.2c09bbc0.css.map",
+    "main.200f6848.js.map": "/react/issue-tracker/static/js/main.200f6848.js.map",
+    "453.5ecdc30c.chunk.js.map": "/react/issue-tracker/static/js/453.5ecdc30c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c09bbc0.css",
+    "static/js/main.200f6848.js"
+  ]
+}
