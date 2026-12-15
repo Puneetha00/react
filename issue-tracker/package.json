@@ -1,6 +1,7 @@
 {
   "name": "issue-tracker",
   "version": "0.1.0",
+  "homepage": "https://puneetha00.github.io/react/issue-tracker",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
